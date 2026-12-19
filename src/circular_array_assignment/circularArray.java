@@ -56,7 +56,7 @@ public class circularArray<T> {
     //first
     public void first(){
         if(isEmpty()) {
-            System.out.println("queueu is already empty!!");
+            System.out.println("queue is already empty!!");
             return;
         }
         int current = head;
@@ -79,7 +79,7 @@ public class circularArray<T> {
     }
 
 
-    //reset all
+    //reset all optional
     public void Reset() {
         for (int i = 0; i < Array.length; i++) {
             Array[i] = null;
@@ -90,15 +90,6 @@ public class circularArray<T> {
 
 
     //expand
-//    public void Expand(){
-//        if(isFull()){
-//            T[] newArray = (T[]) new Object[Array.length * 2];
-//            for (int i = 0; i < Array.length; i++) {
-//                newArray = (T[]) Array[i];
-//            }
-
-    // by me
-
     public void Expand() {
         T[] newArray = (T[]) new Object[Array.length * 2];
 

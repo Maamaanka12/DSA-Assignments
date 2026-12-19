@@ -14,7 +14,7 @@ public class main {
 
 //test 3 removing
 
-        System.out.println(sol.removeTriples("3x deeedbbcccbdaa"));
+//        System.out.println(sol.removeTriples("3x deeedbbcccbdaa"));
     }
 }
 

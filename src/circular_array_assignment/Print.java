@@ -13,15 +13,15 @@ public class Print {
     public Print(String jobId, String studentName,
                  String documentName, int pages) {
 
-        if (jobId == null || jobId.trim().isEmpty()) {
+        if (jobId == null || jobId.isEmpty()) {
             throw new IllegalArgumentException("Job ID cannot be empty.");
         }
 
-        if (studentName == null || studentName.trim().isEmpty()) {
+        if (studentName == null || studentName.isEmpty()) {
             throw new IllegalArgumentException("Student name cannot be empty.");
         }
 
-        if (documentName == null || documentName.trim().isEmpty()) {
+        if (documentName == null || documentName.isEmpty()) {
             throw new IllegalArgumentException("Document name cannot be empty.");
         }
 
